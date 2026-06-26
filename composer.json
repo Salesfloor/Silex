@@ -44,7 +44,7 @@
         "symfony/twig-bridge": "^4.0",
         "symfony/validator": "^4.0",
         "symfony/var-dumper": "^4.0",
-        "twig/twig": "^2.0",
+        "twig/twig": "^3.0",
         "doctrine/dbal": "^2.2",
         "swiftmailer/swiftmailer": "^5",
         "monolog/monolog": "^1.4.1",
